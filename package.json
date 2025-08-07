@@ -1,0 +1,12 @@
+{
+  "name": "ai-video-pipeline-backend",
+  "version": "1.0.0",
+  "description": "Backend server for the Agentic AI Pipeline project. NOTE: This server is now deprecated and not in use.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "echo \"This server is deprecated. The app now runs fully on the client-side.\" && exit 0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
